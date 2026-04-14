@@ -1,0 +1,5 @@
+nombre=input("cual es tu nombre: ")
+edad=int(input("cuantos años tienes: "))
+peso=float(input("cuanto pesas:"))
+print("hola",nombre,"tu edad es",edad,"tu peso es",peso)
+print(f"hola {nombre} tu edad es {edad} tu peso es {peso}")

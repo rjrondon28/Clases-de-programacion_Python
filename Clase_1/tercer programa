@@ -1,0 +1,4 @@
+fecha=int(input("mi fecha de nacimiento es: "))
+fecha_sctual=int(input("la fecha actual es: "))
+edad=fecha_sctual-fecha
+print(f"mi fecha de nacimiento es {fecha} la fecha actual es {fecha_sctual} mi edad es {edad}")

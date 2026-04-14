@@ -1,0 +1,5 @@
+nombre=input("cual es el producto")
+precio=float(input("precios del producto"))
+iva=float(input("iva del producto"))
+product_iva=precio*iva
+print(f"el producto es {nombre} el precio es {precio} el iva es {iva} el precio con iva es {product_iva}")
